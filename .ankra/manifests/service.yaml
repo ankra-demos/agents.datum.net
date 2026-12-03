@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: agents.datum.net
+  name: agents-datum-net
   labels:
-    app.kubernetes.io/name: agents.datum.net
+    app.kubernetes.io/name: agents-datum-net
 spec:
   type: ClusterIP
   selector:
-    app.kubernetes.io/name: agents.datum.net
+    app.kubernetes.io/name: agents-datum-net
   ports:
     - name: http
       port: 80
