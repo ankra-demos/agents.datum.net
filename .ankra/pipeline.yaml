@@ -36,7 +36,7 @@ stages:
       - "checkout"
     network: "egress-https"
     build:
-      dockerfile: "Dockerfile.datum"
+      dockerfile: "Dockerfile"
       context: "."
       provenance: true
       sbom: true
